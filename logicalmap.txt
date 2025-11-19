@@ -1,0 +1,13 @@
+
+
+Python 
+R
+
+    SQL
+        PostgreSQL - PGadmin
+        MYSQL - Oracle - PHP
+        NoSQL - 
+
+
+Pending 
+Ruby 
